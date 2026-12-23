@@ -72,3 +72,26 @@ New features in the 2025 edition include:
 I consider this to be all the essentials I wanted to cover in updating this app for 2025! Woot! I hope you find using ADF Opus 2025 to be as enjoyable as I do! It's not perfect but it's got you covered.
 
 I hope managing Amiga disk images just a little bit easier for you!
+
+## Machine Tools Disclosure
+
+<table>
+<tr>
+<td width="240" valign="top"><a href="https://github.com/chironb/Machine-Generated-Disclosure-Logos"><img src="https://raw.githubusercontent.com/chironb/Machine-Generated-Disclosure-Logos/main/Machine_Logos_Level1_Human_Crafted_150DPI.png" width="220" alt="HUMAN CRAFTED logo"></a></td>
+<td valign="top">
+
+**HUMAN CRAFTED**
+
+Primarily human-made with a modicum, or less, of machine content or influence.
+
+The original version was written by the original author before AI tools coding tools existed. 
+
+This project update is NOT vibe-coded! I wrote the program changes myself by hand. I was new to Win32 development and AI helped my debugging and learning process. I do not remember exactly the proportions of code that were written by the original author, the blocks of code that I struggled with until I gave up and asked AI to help me fix it, and finally the original code I wrote from scratch. Therefore this is an estimate since it's hard to pull all these sources apart since I only interacted with the AI via a chat window and the AI had no read or write access to the project files whatsoever. It is highly unlikely that the overall percentage of code that was touched by AI was more than maybe 5%. 
+
+What little I used of AI was for: debugging compiler errors and errors that arose from not knowing Win32 development, help in understanding the code base in general as I was modifying an existing application from about twenty-years ago, and help in understanding how Win32 works as this was my first time developing a Windows application using the Win32 libraries. 
+
+*[What does this logo mean?](https://github.com/chironb/Machine-Generated-Disclosure-Logos)*
+
+</td>
+</tr>
+</table>
