@@ -86,7 +86,11 @@ Primarily human-made with a modicum, or less, of machine content or influence.
 
 The original version was written by the original author before AI tools coding tools existed. 
 
-This project update is NOT vibe-coded! I wrote the program changes myself by hand. I was new to Win32 development and AI helped my debugging and learning process. I do not remember exactly the proportions of code that were written by the original author, the blocks of code that I struggled with until I gave up and asked AI to help me fix it, and finally the original code I wrote from scratch. Therefore this is an estimate since it's hard to pull all these sources apart since I only interacted with the AI via a chat window and the AI had no read or write access to the project files whatsoever. It is highly unlikely that the overall percentage of code that was touched by AI was more than maybe 5%. 
+This project update is NOT vibe-coded! 
+
+I wrote the program myself by hand. I took pictures of my own computers and hardware in my collection, I did all the photo isolation by hand in GIMP, I used Inkscape to do all the graphic design like logos and icons, I created the sound design myself using my audio setup and gear, and I did all the UI/UX myself by hand. 
+
+I was new to Win32 development and AI helped my debugging and learning process. I do not remember exactly the proportions of code that were written by the original author, the blocks of code that I struggled with until I gave up and asked AI to help me fix it, and finally the original code I wrote from scratch. Therefore this is an estimate since it's hard to pull all these sources apart since I only interacted with the AI via a chat window and the AI had no read or write access to the project files whatsoever. It is highly unlikely that the overall percentage of code that was touched by AI was more than maybe 5%. 
 
 What little I used of AI was for: debugging compiler errors and errors that arose from not knowing Win32 development, help in understanding the code base in general as I was modifying an existing application from about twenty-years ago, and help in understanding how Win32 works as this was my first time developing a Windows application using the Win32 libraries. 
 
